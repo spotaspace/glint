@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-06T14:35:14.373Z",
+  "generatedAt": "2026-12-07T17:22:39.558Z",
   "channels": {
     "world": {
       "label": "World",
       "facts": [
         {
-          "text": "On this day in 1877, Washington D.C. became the first city to hear a human voice recorded and played back, when Thomas Edison demonstrated his phonograph to stunned editors at Scientific American."
+          "text": "On this day in 1941, Japan attacked Pearl Harbor — but Hawaii was not yet a US state. It wouldn't become the 50th state for another 18 years, in 1959."
         },
         {
-          "text": "On this day in 1921, the Anglo-Irish Treaty was signed in London, partitioning Ireland and creating the Irish Free State — a border whose consequences still shape European politics a century later."
+          "text": "On this day in 1988, a 6.8-magnitude earthquake struck Soviet Armenia, killing 25,000 people in under four minutes and flattening the city of Spitak entirely."
         },
         {
-          "text": "Mongolia has more horses than people. With roughly 4.3 million residents and over 5 million horses, it remains the only country on Earth where horses still outnumber humans."
+          "text": "More people live within a 25-mile radius of Jakarta than in the entire country of Australia."
         },
         {
-          "text": "The country with the highest percentage of women in parliament is Rwanda, where women hold over 61% of seats in the lower house — surpassing every Scandinavian nation."
+          "text": "The country with the highest median age in the world is Monaco, where the median resident is older than 55 — nearly two decades older than the global median."
         },
         {
-          "text": "More people live inside a 40-mile radius of Tokyo than in the entire country of Canada."
+          "text": "Canada has more lakes than every other country on Earth combined, holding roughly 60% of the world's fresh lake water within its borders."
         }
       ]
     },
@@ -25,19 +25,19 @@
       "label": "Markets",
       "facts": [
         {
-          "text": "On this day in 1923, the Dow Jones Industrial Average closed at 95.52 — a level that would take the full roaring decade to nearly triple before the 1929 collapse erased most of it."
+          "text": "On December 7, 1941, the day Pearl Harbor was attacked, the Dow Jones fell just 2.9% — markets had already priced in a probable Pacific war for months."
         },
         {
-          "text": "On December 6, 2010, WikiLeaks financial pressure became real when Visa suspended payments to the organization, demonstrating that payment networks can effectively blockade any entity before a court orders them to."
+          "text": "On December 7, 1972, NASA launched Apollo 17. Lockheed, Boeing, and Grumman had collectively billed NASA over $25 billion in today's dollars for the Apollo program — the most lucrative government contract in peacetime history."
         },
         {
-          "text": "The U.S. penny costs about 3.7 cents to produce. The U.S. Mint loses hundreds of millions of dollars annually minting a coin whose primary economic function is rounding."
+          "text": "The entire market cap of the global tulip market at peak mania in 1637 was likely smaller than a single mid-sized Dutch merchant's annual trade revenue — the bubble was local, brief, and mostly mythologized later."
         },
         {
-          "text": "Berkshire Hathaway's Class A share has never been split. At roughly $700,000 per share, it is the highest-priced stock on any major exchange — by design, to discourage short-term speculation."
+          "text": "Warren Buffett's Berkshire Hathaway earned more from a single Apple position than the entire GDP of Iceland — at its 2023 peak, the stake was worth over $177 billion."
         },
         {
-          "text": "The Dutch East India Company paid uninterrupted dividends for nearly 200 years. When it was finally wound down in 1799, it had accumulated debts equivalent to several times the Dutch national budget."
+          "text": "The New York Stock Exchange was founded under a buttonwood tree in 1792 by 24 brokers. The founding agreement was 30 words long."
         }
       ]
     },
@@ -45,19 +45,19 @@
       "label": "Science",
       "facts": [
         {
-          "text": "On this day in 1877, Thomas Edison recorded the human voice for the first time — but the physics that made it possible, sound waves physically carving matter, is the same principle inside every vinyl record played today."
+          "text": "On this day in 1972, Apollo 17 launched — the last time humans left Earth orbit. No human has traveled beyond low Earth orbit in the 54 years since."
         },
         {
-          "text": "On December 6, 1917, the largest man-made explosion before the atomic bomb leveled Halifax, Nova Scotia. The shockwave was heard 300 kilometers away, carried by atmospheric ducting — a phenomenon still used to detect nuclear tests."
+          "text": "On this day in 1941, the attack on Pearl Harbor sank the USS Arizona in nine minutes. She still leaks about a quart of oil per day from her sunken hull."
         },
         {
-          "text": "Your bones are not static structures. The entire adult skeleton replaces itself roughly every decade, with some cells dissolving old bone and others depositing new crystal within hours of each other, continuously."
+          "text": "A neutron star packs more mass than the Sun into a sphere the size of a city. A teaspoon of its material would weigh roughly a billion tons on Earth."
         },
         {
-          "text": "A neutron star packs more mass than the Sun into a sphere the size of a city. Its surface gravity is so extreme that a marshmallow dropped from one meter would strike it with the energy of a nuclear weapon."
+          "text": "Your body replaces almost all its atoms every few years, yet your neurons from birth stay with you for life — you think with cells older than most of your molecules."
         },
         {
-          "text": "The human eye can detect a single photon — the smallest possible unit of light. In perfect darkness, your visual system is operating at the absolute physical limit of sensitivity the universe permits."
+          "text": "Octopuses have three hearts, blue blood, and neurons distributed throughout their arms, meaning each limb can taste, touch, and act semi-independently of the brain."
         }
       ]
     },
@@ -65,19 +65,19 @@
       "label": "Today in history",
       "facts": [
         {
-          "text": "On this day in 1877, Thomas Edison recorded the human voice for the first time. The phonograph predates the Eiffel Tower by 12 years — recorded sound is older than Paris's most iconic landmark."
+          "text": "On this day in 1941, Pearl Harbor was attacked — but the USS Constitution, launched in 1797, was still an active commissioned US Navy vessel. It still is."
         },
         {
-          "text": "Oxford University was already 300 years old when the Aztec Empire was founded. Medieval English students were complaining about tuition before Tenochtitlan laid its first stone."
+          "text": "Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid. The pyramid is that old."
         },
         {
-          "text": "On this day in 1917, Finland declared independence — a nation that had been a Swedish duchy longer than the United States has existed as a country."
+          "text": "Today in 1972, Apollo 17 launched — the last humans to leave Earth orbit. That was 54 years ago, longer than the gap between the Wright Brothers and Sputnik."
         },
         {
-          "text": "Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid. She was separated from Khufu by 2,500 years; from Armstrong, by 2,000."
+          "text": "Oxford University was teaching students before the Aztec Empire existed. When Montezuma was born, Oxford had already been open for 300 years."
         },
         {
-          "text": "The fax machine was invented in 1843 — before the American Civil War, before the telephone, before Edison's lightbulb. Offices were faxing documents while people still traveled by horse."
+          "text": "On this day in 1917, Finland declared independence from Russia. The country is younger than some trees currently living in Central Park."
         }
       ]
     },
@@ -85,19 +85,19 @@
       "label": "Words",
       "facts": [
         {
-          "text": "Vellichor (n.): the strange wistfulness of a used bookshop. Coined by John Koenig in 'The Dictionary of Obscure Sorrows' (2021), it feels ancient because Koenig built it to sound that way."
+          "text": "Hiraeth (Welsh): a homesickness for a home you cannot return to — or never had. English has no equivalent, which may explain why the word travels so well."
         },
         {
-          "text": "Saudade (n.): Portuguese for a melancholic longing for something you may never have had. Linguists debate whether it's truly untranslatable, but most agree nothing in English comes close."
+          "text": "Sonder (coined 2012, Dictionary of Obscure Sorrows): the realization that each passerby has a life as vivid and complex as your own. It spread faster than most words coined in centuries."
         },
         {
-          "text": "On this day in 1877, Thomas Edison announced the phonograph — a device for recording sound. The word he coined for it fused Greek phōnē (voice) with graphō (to write): a machine that writes voices."
+          "text": "On this day in 1941, the attack on Pearl Harbor prompted Churchill to write in his diary that he 'went to bed and slept the sleep of the saved.' The word 'relief' rarely carried such weight."
         },
         {
-          "text": "Hiraeth (n.): Welsh for a homesickness for a home you cannot return to, or one that never existed. It carries grief, longing, and belonging simultaneously — three English words compressed into one."
+          "text": "Mamihlapinatapai (Yaghan): a look shared between two people, each wishing the other would initiate something they both desire. The language it comes from had, by 2022, one remaining native speaker."
         },
         {
-          "text": "On December 6, 1865, the 13th Amendment was ratified, abolishing slavery. The operative word 'abolished' comes from Latin abolēre — to destroy utterly — from ab- (away) + olēre (to cause to grow). To un-grow a thing."
+          "text": "Vellichor (Dictionary of Obscure Sorrows, but rooted in Latin vellum): the strange wistfulness of used bookshops. The smell has a name too — biblichor — though neither word is yet in a standard dictionary."
         }
       ]
     },
@@ -105,19 +105,19 @@
       "label": "Blockchain",
       "facts": [
         {
-          "text": "On this date in 2017, Bitcoin crossed $12,000 for the first time — then hit $19,783 eleven days later. The entire move took less time than a typical SEC comment period."
+          "text": "On this date in 2017, Bitcoin crossed $14,000 for the first time — then hit $17,000 three days later. The CME launched Bitcoin futures that same week, letting institutions short it for the first time."
         },
         {
-          "text": "On Dec 6, 2021, Bitcoin flash-crashed 25% in under an hour, liquidating $2.5B in leveraged positions — the largest single-day liquidation event in crypto history at the time."
+          "text": "On Dec 7, 2021, Ethereum's daily gas fees peaked above $50 per transaction as NFT mints clogged the network — a pressure that directly accelerated the EIP-1559 burn-mechanism adoption."
         },
         {
-          "text": "The Bitcoin genesis block contains a hidden message: 'The Times 03/Jan/2009 Chancellor on brink of second bailout for banks.' Satoshi embedded it manually — it cannot appear by accident."
+          "text": "Bitcoin's genesis block contains the headline 'Chancellor on brink of second bailout for banks' — not as metadata, but as a deliberate timestamp proving no coins were pre-mined before Jan 3, 2009."
         },
         {
-          "text": "Ethereum's EIP-1559, deployed in 2021, introduced a base fee that is burned rather than paid to miners. By 2024, over 4 million ETH had been destroyed, making ETH periodically deflationary."
+          "text": "The DAO hack of 2016 drained 3.6M ETH through a recursive withdrawal exploit. The attacker couldn't move the funds for 28 days due to a lockup rule — giving Ethereum time to hard-fork and reverse it."
         },
         {
-          "text": "The DAO hack of 2016 exploited a reentrancy bug to drain 3.6M ETH — but the attacker was legally unable to move the funds for 28 days, giving Ethereum time to hard fork and reverse the theft."
+          "text": "Satoshi's known wallet addresses hold roughly 1.1M BTC, untouched since 2009. If moved, on-chain analysis would detect it within seconds — making them the most watched addresses in financial history."
         }
       ]
     },
@@ -125,19 +125,19 @@
       "label": "AI",
       "facts": [
         {
-          "text": "On this date in 2017, Google Brain published 'Attention Is All You Need' — the transformer paper. Every major language model today descends from that architecture, yet the authors expected it to remain a niche tool for translation tasks."
+          "text": "On this date in 2017, DeepMind's AlphaZero defeated Stockfish 8 after training for just 4 hours on chess — having started with no knowledge beyond the rules."
         },
         {
-          "text": "On this date in 2023, Mistral AI released Mixtral 8x7B with no warning — just a magnet link on X. The sparse mixture-of-experts model matched GPT-3.5 on most benchmarks while using roughly a third of the active parameters per token."
+          "text": "On this date in 2015, OpenAI was formally incorporated, with a founding pledge of $1 billion from Musk, Altman, and others — most of which was never actually contributed."
         },
         {
-          "text": "GPT-4's training run is estimated to have consumed around 50 gigawatt-hours of electricity — comparable to the annual consumption of 4,500 average U.S. homes, spent producing a single model checkpoint."
+          "text": "GPT-4's training run is estimated to have consumed roughly 50 gigawatt-hours of electricity — comparable to the annual consumption of 4,500 average US homes, spent in weeks."
         },
         {
-          "text": "AlphaFold 2 predicted structures for over 200 million proteins — essentially the entire known protein universe — in roughly 18 months. Structural biologists had manually solved around 170,000 structures across the prior six decades."
+          "text": "The Transformer architecture, now the backbone of nearly every major language model, was introduced in a 2017 paper by 8 authors — 6 of whom have since left Google."
         },
         {
-          "text": "The winning entry of the 2012 ImageNet competition, AlexNet, achieved a top-5 error rate of 15.3%. The runner-up, using traditional computer vision, scored 26.2%. That 11-point gap in one year effectively ended an entire research paradigm."
+          "text": "RLHF, the technique that turned raw language models into usable assistants, was first proposed not by an AI lab but in a 2017 paper co-authored by researchers at OpenAI and DeepMind before either had deployed a product."
         }
       ]
     }
