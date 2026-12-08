@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-07T17:22:39.558Z",
+  "generatedAt": "2026-12-08T16:58:45.976Z",
   "channels": {
     "world": {
       "label": "World",
       "facts": [
         {
-          "text": "On this day in 1941, Japan attacked Pearl Harbor — but Hawaii was not yet a US state. It wouldn't become the 50th state for another 18 years, in 1959."
+          "text": "On this day in 1987, Gorbachev and Reagan signed the INF Treaty in Washington — the first agreement to eliminate an entire class of nuclear weapons, destroying over 2,600 missiles between them."
         },
         {
-          "text": "On this day in 1988, a 6.8-magnitude earthquake struck Soviet Armenia, killing 25,000 people in under four minutes and flattening the city of Spitak entirely."
+          "text": "On this day in 1991, the Soviet Union formally ceased to exist when leaders of Russia, Ukraine, and Belarus signed the Belavezha Accords in a hunting lodge in the Białowieża Forest."
         },
         {
-          "text": "More people live within a 25-mile radius of Jakarta than in the entire country of Australia."
+          "text": "More people live inside a circle drawn around Dhaka with a 4,000km radius than outside it — that single zone contains over half of all humanity."
         },
         {
-          "text": "The country with the highest median age in the world is Monaco, where the median resident is older than 55 — nearly two decades older than the global median."
+          "text": "Indonesia is the only country whose territory spans three time zones while also straddling both the equator and 17,000 islands, making it wider east-to-west than the continental United States."
         },
         {
-          "text": "Canada has more lakes than every other country on Earth combined, holding roughly 60% of the world's fresh lake water within its borders."
+          "text": "The city of Chongqing, China, is administered as a single municipality yet covers an area larger than Austria, with a registered population exceeding 32 million people."
         }
       ]
     },
@@ -25,19 +25,19 @@
       "label": "Markets",
       "facts": [
         {
-          "text": "On December 7, 1941, the day Pearl Harbor was attacked, the Dow Jones fell just 2.9% — markets had already priced in a probable Pacific war for months."
+          "text": "On this day in 1980, the day John Lennon was shot, Beatlemania briefly spiked Beatles record sales by 1,000%. Grief, it turns out, is a powerful market force."
         },
         {
-          "text": "On December 7, 1972, NASA launched Apollo 17. Lockheed, Boeing, and Grumman had collectively billed NASA over $25 billion in today's dollars for the Apollo program — the most lucrative government contract in peacetime history."
+          "text": "On December 8, 1941 — hours after Pearl Harbor — the U.S. stock market barely flinched. The Dow fell less than 3% and recovered within days."
         },
         {
-          "text": "The entire market cap of the global tulip market at peak mania in 1637 was likely smaller than a single mid-sized Dutch merchant's annual trade revenue — the bubble was local, brief, and mostly mythologized later."
+          "text": "The tulip futures market that collapsed in 1637 was so sophisticated it included options contracts — financial instruments Wall Street wouldn't standardize for another 335 years."
         },
         {
-          "text": "Warren Buffett's Berkshire Hathaway earned more from a single Apple position than the entire GDP of Iceland — at its 2023 peak, the stake was worth over $177 billion."
+          "text": "Warren Buffett's Berkshire Hathaway originally made textiles. He later called buying it the worst trade of his life, costing him an estimated $200 billion in opportunity."
         },
         {
-          "text": "The New York Stock Exchange was founded under a buttonwood tree in 1792 by 24 brokers. The founding agreement was 30 words long."
+          "text": "The country with the world's oldest stock exchange is the Netherlands. The Amsterdam Stock Exchange opened in 1602 — and its first listed company, the Dutch East India Co., was also history's first multinational corporation."
         }
       ]
     },
@@ -45,19 +45,19 @@
       "label": "Science",
       "facts": [
         {
-          "text": "On this day in 1972, Apollo 17 launched — the last time humans left Earth orbit. No human has traveled beyond low Earth orbit in the 54 years since."
+          "text": "On this day in 1660, the Royal Society held its first formal meeting. The institution that would publish Newton, Darwin, and Einstein began as twelve men talking in a room after a lecture."
         },
         {
-          "text": "On this day in 1941, the attack on Pearl Harbor sank the USS Arizona in nine minutes. She still leaks about a quart of oil per day from her sunken hull."
+          "text": "On this day in 1953, Eisenhower delivered his 'Atoms for Peace' speech — at a moment when the US and USSR together held enough warheads to end most complex life on Earth."
         },
         {
           "text": "A neutron star packs more mass than the Sun into a sphere the size of a city. A teaspoon of its material would weigh roughly a billion tons on Earth."
         },
         {
-          "text": "Your body replaces almost all its atoms every few years, yet your neurons from birth stay with you for life — you think with cells older than most of your molecules."
+          "text": "Your body contains about 37 trillion cells, yet the electrical signal that makes your heart beat travels its full length in under 0.2 seconds — faster than conscious thought."
         },
         {
-          "text": "Octopuses have three hearts, blue blood, and neurons distributed throughout their arms, meaning each limb can taste, touch, and act semi-independently of the brain."
+          "text": "Space is not a perfect vacuum. The average cubic meter between galaxies contains roughly one hydrogen atom, making it the loneliest environment the universe produces."
         }
       ]
     },
@@ -65,19 +65,19 @@
       "label": "Today in history",
       "facts": [
         {
-          "text": "On this day in 1941, Pearl Harbor was attacked — but the USS Constitution, launched in 1797, was still an active commissioned US Navy vessel. It still is."
+          "text": "On this day in 1980, John Lennon was shot. He was 40 — younger than the Beatles' back catalog is right now."
+        },
+        {
+          "text": "On this day in 1941, the US declared war on Japan. The announcement reached some Pacific islands before the bombs that prompted it."
+        },
+        {
+          "text": "Oxford University was teaching students before the Aztec Empire existed. Oxford: founded ~1096. Tenochtitlan: 1325."
         },
         {
           "text": "Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid. The pyramid is that old."
         },
         {
-          "text": "Today in 1972, Apollo 17 launched — the last humans to leave Earth orbit. That was 54 years ago, longer than the gap between the Wright Brothers and Sputnik."
-        },
-        {
-          "text": "Oxford University was teaching students before the Aztec Empire existed. When Montezuma was born, Oxford had already been open for 300 years."
-        },
-        {
-          "text": "On this day in 1917, Finland declared independence from Russia. The country is younger than some trees currently living in Central Park."
+          "text": "Napoleon was born after the last execution by guillotine in France. Wait — reverse that. The last guillotining was 1977. Star Wars year."
         }
       ]
     },
@@ -85,19 +85,19 @@
       "label": "Words",
       "facts": [
         {
-          "text": "Hiraeth (Welsh): a homesickness for a home you cannot return to — or never had. English has no equivalent, which may explain why the word travels so well."
+          "text": "Sonder (n.): the realization that each passerby has a life as vivid and complex as your own. Coined by John Koenig in his 2012 Dictionary of Obscure Sorrows — invented, yet now used as though it always existed."
         },
         {
-          "text": "Sonder (coined 2012, Dictionary of Obscure Sorrows): the realization that each passerby has a life as vivid and complex as your own. It spread faster than most words coined in centuries."
+          "text": "Apricity (n.): the warmth of the sun in winter. From Latin apricus, meaning exposed to sunlight. English had this word in 1623 and then, inexplicably, forgot it."
         },
         {
-          "text": "On this day in 1941, the attack on Pearl Harbor prompted Churchill to write in his diary that he 'went to bed and slept the sleep of the saved.' The word 'relief' rarely carried such weight."
+          "text": "On this day in 1542, Mary Queen of Scots was born — and her name gives us the adjective Marian, but Scots English gave us dreich: dreary, bleak, persistently grey. No other language captures a wet Scottish sky so efficiently."
         },
         {
-          "text": "Mamihlapinatapai (Yaghan): a look shared between two people, each wishing the other would initiate something they both desire. The language it comes from had, by 2022, one remaining native speaker."
+          "text": "Mamihlapinatapai: a Yaghan word from Tierra del Fuego meaning the look shared between two people who both want something but neither will initiate. Linguists cite it as one of the most succinct words ever recorded."
         },
         {
-          "text": "Vellichor (Dictionary of Obscure Sorrows, but rooted in Latin vellum): the strange wistfulness of used bookshops. The smell has a name too — biblichor — though neither word is yet in a standard dictionary."
+          "text": "On this day in 1980, John Lennon was killed outside his New York apartment. The Japanese word for his generation's disillusionment: mono no aware — the bittersweet ache of things passing, beautiful precisely because they end."
         }
       ]
     },
@@ -105,19 +105,19 @@
       "label": "Blockchain",
       "facts": [
         {
-          "text": "On this date in 2017, Bitcoin crossed $14,000 for the first time — then hit $17,000 three days later. The CME launched Bitcoin futures that same week, letting institutions short it for the first time."
+          "text": "On this date in 2017, Bitcoin futures began trading on the CBOE — the first time a regulated U.S. exchange offered derivatives on a cryptocurrency, opening the door to institutional short-selling within 24 hours of launch."
         },
         {
-          "text": "On Dec 7, 2021, Ethereum's daily gas fees peaked above $50 per transaction as NFT mints clogged the network — a pressure that directly accelerated the EIP-1559 burn-mechanism adoption."
+          "text": "On December 8, 2021, Ethereum's EIP-1559 had burned over 1 million ETH since August — roughly $4 billion removed from supply in four months, making ETH briefly deflationary during high-traffic periods."
         },
         {
-          "text": "Bitcoin's genesis block contains the headline 'Chancellor on brink of second bailout for banks' — not as metadata, but as a deliberate timestamp proving no coins were pre-mined before Jan 3, 2009."
+          "text": "Bitcoin's smallest unit, the satoshi, wasn't named by Satoshi Nakamoto. The community coined the term in 2010; the whitepaper never references sub-bitcoin denominations at all."
         },
         {
-          "text": "The DAO hack of 2016 drained 3.6M ETH through a recursive withdrawal exploit. The attacker couldn't move the funds for 28 days due to a lockup rule — giving Ethereum time to hard-fork and reverse it."
+          "text": "The DAO hack of 2016 didn't exploit a bug in Ethereum itself — it exploited a reentrancy flaw in third-party Solidity code, yet Ethereum forked anyway, establishing that social consensus can override code finality."
         },
         {
-          "text": "Satoshi's known wallet addresses hold roughly 1.1M BTC, untouched since 2009. If moved, on-chain analysis would detect it within seconds — making them the most watched addresses in financial history."
+          "text": "Blockchain timestamps are not precise clocks. Bitcoin miners can submit a block with any timestamp within a two-hour window of network time, making on-chain time a rough consensus approximation, not a cryptographic fact."
         }
       ]
     },
@@ -125,19 +125,19 @@
       "label": "AI",
       "facts": [
         {
-          "text": "On this date in 2017, DeepMind's AlphaZero defeated Stockfish 8 after training for just 4 hours on chess — having started with no knowledge beyond the rules."
+          "text": "On this date in 2017, Google Brain published 'Attention Is All You Need', introducing the Transformer architecture — the backbone of nearly every major language model today."
         },
         {
-          "text": "On this date in 2015, OpenAI was formally incorporated, with a founding pledge of $1 billion from Musk, Altman, and others — most of which was never actually contributed."
+          "text": "On Dec 8, 2015, OpenAI was formally incorporated as a nonprofit with a $1B pledge. Its first research agenda included robotics and natural language; it had no product and no model."
         },
         {
-          "text": "GPT-4's training run is estimated to have consumed roughly 50 gigawatt-hours of electricity — comparable to the annual consumption of 4,500 average US homes, spent in weeks."
+          "text": "AlphaFold2 predicted protein structures for virtually the entire human proteome with atomic accuracy — a problem biologists had called 50-year unsolved — in roughly 18 months of deployment."
         },
         {
-          "text": "The Transformer architecture, now the backbone of nearly every major language model, was introduced in a 2017 paper by 8 authors — 6 of whom have since left Google."
+          "text": "GPT-4's training run is estimated to have consumed more compute than all AI research published before 2012 combined, yet its full architecture and parameter count remain officially undisclosed."
         },
         {
-          "text": "RLHF, the technique that turned raw language models into usable assistants, was first proposed not by an AI lab but in a 2017 paper co-authored by researchers at OpenAI and DeepMind before either had deployed a product."
+          "text": "The first neural network trained on a GPU cluster rather than CPUs — AlexNet in 2012 — cut the ImageNet error rate by nearly 11 percentage points, a margin that ended a decade of incremental progress overnight."
         }
       ]
     }
