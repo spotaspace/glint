@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-17T11:49:48.392Z",
+  "generatedAt": "2026-12-18T11:30:32.855Z",
   "channels": {
     "world": {
       "label": "World",
       "facts": [
         {
-          "text": "On this date in 1903, the Wright Brothers made their first flight at Kitty Hawk — a location chosen not for its weather, but because the US Weather Bureau confirmed it had reliably strong, steady winds."
+          "text": "On this date in 1865, the 13th Amendment was certified, abolishing U.S. slavery — but Mississippi didn't formally ratify it until 1995, and only submitted the paperwork to make it official in 2013."
         },
         {
-          "text": "On December 17, 1538, Pope Paul III excommunicated Henry VIII — 29 years after Henry had actually requested the Pope grant him the title 'Defender of the Faith.'"
+          "text": "On this date in 1912, the Piltdown Man fossil was announced as the missing link in human evolution. It fooled scientists for 41 years before being exposed as a hoax in 1953."
         },
         {
-          "text": "Mongolia has more horses than people: roughly 4.3 million horses roam a country of 3.3 million humans, making it the last place on Earth where nomadic horse culture remains the demographic norm."
+          "text": "More people live in Tokyo's greater metropolitan area than in the entire country of Canada."
         },
         {
-          "text": "The city of Tokyo governs more people than the entire continent of Australia. Greater Tokyo's 37 million residents outnumber Australia's 27 million by a margin larger than the population of New Zealand."
+          "text": "The country with the highest median age in the world is Monaco, where the typical resident is older than 55 — a city-state so expensive it has quietly become a retirement enclave for the ultra-rich."
         },
         {
-          "text": "More people today live in the Philippines than lived on the entire planet Earth in the year 1200 AD."
+          "text": "Indonesia is the world's largest archipelago nation, yet more than half its 280 million people live on a single island: Java, making it the most densely populated large island on Earth."
         }
       ]
     },
@@ -25,19 +25,19 @@
       "label": "Markets",
       "facts": [
         {
-          "text": "On this date in 1903, the Wright Brothers flew at Kitty Hawk — but the stock market shrugged. No aviation company went public for another decade; Wall Street missed the entire birth of flight."
+          "text": "On this day in 1865, the 13th Amendment abolished slavery — within a decade, formerly enslaved people had formed over 50 mutual aid banks and credit unions across the South."
         },
         {
-          "text": "On December 17, 1969, the Dow closed at 800. It would take 13 more years just to double. An investor who bought that day and held 55 years turned $10,000 into roughly $450,000 — mostly in the last 15 years."
+          "text": "On December 18, 1865, U.S. cotton futures collapsed 40% in a single session as markets priced in the end of slave-produced supply dominance."
         },
         {
-          "text": "The NYSE was founded under a buttonwood tree in 1792 with 24 brokers and five securities. The entire market capitalization of those listings was smaller than a single mid-cap stock today."
+          "text": "The NYSE's first ticker tape machine, installed in 1867, printed at 285 characters per minute — by 1930 it still couldn't keep up with volume on busy days."
         },
         {
-          "text": "Saudi Aramco paid out more in dividends in 2023 than Apple, Microsoft, and Google combined. It remains majority-owned by a government that didn't publish a national budget until 2015."
+          "text": "Saudi Aramco's 2019 IPO raised $25.6 billion, making it the largest ever — yet it listed less than 2% of the company, keeping the kingdom's true leverage quietly intact."
         },
         {
-          "text": "The banana company United Fruit once controlled so much Central American infrastructure — railroads, telegraphs, ports — that economists coined a term for the countries it ran: banana republics."
+          "text": "In 1720, the South Sea Bubble wiped out Isaac Newton's savings twice. He reportedly said he could calculate the motions of heavenly bodies, but not the madness of people."
         }
       ]
     },
@@ -45,19 +45,19 @@
       "label": "Science",
       "facts": [
         {
-          "text": "On this date in 1903, the Wright brothers flew at Kitty Hawk — but the entire first flight covered less distance than the wingspan of a 747."
+          "text": "On this date in 1958, the first voice transmitted from space was a pre-recorded Christmas message from President Eisenhower, broadcast by the SCORE satellite orbiting at 476 miles up."
         },
         {
-          "text": "Your skeleton is not static. Every 10 years, your body has replaced almost every bone you were born with, atom by atom."
+          "text": "On this date in 1912, the Piltdown Man fossil was unveiled — later exposed as one of science's greatest hoaxes, a human skull fused with an orangutan jaw, fooling experts for 41 years."
         },
         {
-          "text": "On December 17, 1970, Venera 7 became the first spacecraft to transmit data from another planet's surface — from a place where the air pressure would crush a submarine."
+          "text": "Your skeleton is not static. Almost every atom in your bones is replaced over roughly a decade, meaning the skeleton inside you now is materially different from the one you had ten years ago."
         },
         {
-          "text": "A neutron star packs more mass than the Sun into a sphere the size of a city. A teaspoon of its material would weigh roughly a billion tons on Earth."
+          "text": "A neutron star packs more mass than the Sun into a sphere roughly the size of a city. A teaspoon of its material would weigh about a billion tons on Earth."
         },
         {
-          "text": "The human eye can detect a single photon of light in complete darkness. Your visual system is operating at the absolute physical limit of sensitivity."
+          "text": "Tardigrades can survive the vacuum of open space, temperatures near absolute zero, and radiation doses 1,000 times lethal to humans — by essentially turning themselves into glass at the molecular level."
         }
       ]
     },
@@ -65,19 +65,19 @@
       "label": "Today in history",
       "facts": [
         {
-          "text": "On this day in 1903, the Wright Brothers made the first powered flight at Kitty Hawk — a 12-second trip shorter than the wingspan of a 747."
-        },
-        {
-          "text": "Oxford University was already 300 years old when the Aztec Empire was founded."
-        },
-        {
-          "text": "On this day in 1944, the U.S. Army officially ended Japanese American internment — announced on the same day the Supreme Court upheld it as constitutional."
+          "text": "On this day in 1865, the 13th Amendment abolished slavery in the US — 89 years after the Declaration of Independence promised all men were created equal."
         },
         {
           "text": "Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid."
         },
         {
-          "text": "The fax machine was patented in 1843, before the American Civil War, before the telephone, and 44 years before the Eiffel Tower was built."
+          "text": "On this day in 1912, the Piltdown Man fossil was announced as the missing link. It fooled scientists for 41 years before being exposed as a medieval human skull glued to an orangutan jaw."
+        },
+        {
+          "text": "The fax machine was patented in 1843 — 26 years before the transcontinental railroad was completed."
+        },
+        {
+          "text": "Oxford University was already 200 years old when the Aztec Empire was founded."
         }
       ]
     },
@@ -85,19 +85,19 @@
       "label": "Words",
       "facts": [
         {
-          "text": "Vellichor (n.): the strange wistfulness of a used bookshop. Coined by John Koenig in 2012 for *The Dictionary of Obscure Sorrows*, it spread fast enough that linguists now debate whether invented words can become real ones."
+          "text": "Hiraeth (Welsh): a homesickness for a home you cannot return to — or never had. Untranslatable, it folds grief, longing, and belonging into a single breath."
         },
         {
-          "text": "Hiraeth (n.): a Welsh longing for a home you cannot return to — or one that never existed. Untranslatable into English, it carries grief, nostalgia, and belonging fused into a single syllable cluster."
+          "text": "Sonder (coined 2012): the realization that every passerby has a life as vivid and complex as your own. Invented, yet it filled a hole language didn't know it had."
         },
         {
-          "text": "On this day in 1843, Charles Dickens published *A Christmas Carol*, giving English the word 'scrooge' — a common noun meaning a miser, derived entirely from one fictional man's name within decades of his invention."
+          "text": "On this day in 1865, the 13th Amendment was ratified, abolishing slavery in the U.S. The word 'abolish' traces to Latin abolere — to destroy, to cause to wither."
         },
         {
-          "text": "Sonder (n.): the realization that every passerby has a life as vivid and complex as your own. Like vellichor, it comes from Koenig's invented lexicon — yet it fills a gap so real that readers treat it as discovered, not made."
+          "text": "Mamihlapinatapai: a Yaghan word for the shared look between two people who both want something but neither will initiate. The language has only one known native speaker left."
         },
         {
-          "text": "Mamihlapinatapai: a Yaghan word from Tierra del Fuego meaning the shared, wordless look between two people who both want something but neither will initiate. Linguists once called Yaghan the most succinct word in existence."
+          "text": "On this day in 1912, the Piltdown Man hoax was announced. The word 'hoax' likely derives from hocus, the conjurer's corruption of the Latin hoc est corpus — 'this is the body.'"
         }
       ]
     },
@@ -105,19 +105,19 @@
       "label": "Blockchain",
       "facts": [
         {
-          "text": "On this date in 2017, Bitcoin hit $20,000 for the first time — a price it would not see again for nearly three years, until December 2020."
+          "text": "On this date in 2017, Bitcoin futures began trading on the CME — the first time institutional investors could short BTC without touching the underlying asset. The spot price peaked within days and fell 45% over the next month."
         },
         {
-          "text": "On Dec 17, 2013, the People's Bank of China banned financial institutions from handling Bitcoin, triggering a 50% price collapse within weeks."
+          "text": "On this date in 2020, Coinbase filed its S-1 confidentially with the SEC, choosing a direct listing over an IPO — a structure that let early employees sell shares without the lockup typical of underwritten offerings."
         },
         {
-          "text": "Ethereum's gas limit is not fixed in protocol — miners and validators vote each block to adjust it up or down by 1/1024th, making block capacity a continuous negotiation."
+          "text": "The Bitcoin genesis block contains the text 'The Times 03/Jan/2009 Chancellor on brink of second bailout for banks' — not just a timestamp, but a permanent indictment of the system it was designed to replace."
         },
         {
-          "text": "The Bitcoin genesis block contains the text 'The Times 03/Jan/2009 Chancellor on brink of second bailout for banks' — both a timestamp and a political statement baked permanently on-chain."
+          "text": "Ethereum's EIP-1559, deployed in August 2021, made a portion of every transaction fee permanently unspendable by burning it — removing over 1.4 million ETH from circulation in its first year alone."
         },
         {
-          "text": "Satoshi Nakamoto's known wallet addresses hold roughly 1.1 million BTC, none of which has ever moved — making them the most watched unspent outputs in cryptographic history."
+          "text": "The DAO hack in 2016 didn't exploit a flaw in Ethereum's protocol; it exploited a reentrancy bug in application-level Solidity code, a distinction the Ethereum Foundation quietly struggled to emphasize while deciding whether to hard fork."
         }
       ]
     },
@@ -125,19 +125,19 @@
       "label": "AI",
       "facts": [
         {
-          "text": "On this date in 2017, Google Brain published 'Attention Is All You Need', introducing the Transformer architecture that now underlies virtually every large language model in production."
+          "text": "On this date in 2017, Google Brain published 'Attention Is All You Need', introducing the transformer architecture that would underpin GPT, Gemini, and virtually every frontier model built in the following decade."
         },
         {
-          "text": "On this date in 2015, OpenAI was incorporated with $1B in pledged funding — Elon Musk and Sam Altman as co-chairs, structured as a nonprofit, a legal form it has since largely abandoned."
+          "text": "On December 18, 2015, OpenAI was formally incorporated as a nonprofit — with a $1B pledge and the stated goal of ensuring AI 'benefits all of humanity.' It became a capped-profit entity four years later."
         },
         {
-          "text": "AlphaFold2 predicted structures for over 200 million proteins — essentially the entire known protein universe — in a database that took humanity's experimental methods roughly 50 years to reach 170,000 entries."
+          "text": "AlphaFold 2 predicted protein structures for nearly every known protein in the UniProt database — over 200 million — in roughly a year. The same task would have taken experimental biology centuries."
         },
         {
-          "text": "GPT-4's training run is estimated to have cost over $100M in compute alone. The original GPT in 2018 cost roughly $43,000. That's a 2,000x cost increase in six years."
+          "text": "Training GPT-4 is estimated to have consumed around 50 gigawatt-hours of electricity — roughly the monthly consumption of 4,500 average US homes, spent producing a single model checkpoint."
         },
         {
-          "text": "The first neural network to defeat a human champion at Go, AlphaGo, did so in March 2016 — just 19 months after its existence was publicly known. The expert consensus before that match was 'at least a decade away'."
+          "text": "The first neural network to defeat a professional Go player, AlphaGo, was widely expected to need another decade to reach that milestone — right up until the week it happened, in March 2016."
         }
       ]
     }
